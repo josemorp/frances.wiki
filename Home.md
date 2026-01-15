@@ -9,3 +9,7 @@ Professeure: Silvina Cassarino
 ### Lectures
 
 
+
+### Travail
+
+* [Les connecteurs en Français](https://github.com/josemorp/frances/blob/main/travail/les_connecteurs_en_fran%C3%A7ais.pdf)
