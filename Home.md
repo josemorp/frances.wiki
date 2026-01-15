@@ -12,4 +12,4 @@ Professeure: Silvina Cassarino
 
 ### Travail
 
-* [Les connecteurs en Français](../travail/les_connecteurs_en_fran%C3%A7ais.pdf)
+* [Les connecteurs en Français](../travail/les_connecteurs_en_français.pdf)
