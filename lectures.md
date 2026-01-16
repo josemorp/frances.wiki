@@ -8,4 +8,4 @@
 
 [Étude de l'oeuvre intégrale](lectures/01-stupeur_et_tremblements/Scénario%20pédagogique%20étude%20de%20l'oeuvre%20intégrale%20Stupeur%20et%20tremblements%20d'Amélie%20Nothomb.pdf)
 
-Resumé [odt](lectures/01-stupeur_et_tremblements/stupeur_et_tremblements-resume.odt) [pdf](/lectures/01-stupeur_et_tremblements/stupeur_et_tremblements-resume.pdf)
+Resumé [odt](lectures/01-stupeur_et_tremblements/stupeur_et_tremblements-resume.odt) [pdf](lectures/01-stupeur_et_tremblements/stupeur_et_tremblements-resume.pdf)
