@@ -6,7 +6,7 @@ Professeure: Silvina Cassarino
 
 ## Contenu
 
+* [Ressources](ressources)
 * [Lectures](lectures)
 * [Travail](travail)
 * [Projet](projet)
-
