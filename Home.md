@@ -8,5 +8,5 @@ Professeure: Silvina Cassarino
 
 * [Lectures](lectures)
 * Travail
-* Projet
+* [Projet](projet)
 
