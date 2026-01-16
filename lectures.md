@@ -14,7 +14,7 @@ Resumé [odt](lectures/01-stupeur_et_tremblements/stupeur_et_tremblements-resume
 
 "La liste de mes envies", par Grégoire Delacourt.
 
-[livre en pdf](lectures\02-la_liste_de_mes_envies\la-liste-de-mes-envies.pdf)
+[livre en pdf](lectures\02-la_liste_de_mes_envies\la_liste_de_mes_envies.pdf)
 
-[review](lectures/02-la_liste_de_mes_envies/La-liste-de-mes-envies-review.pdf)
+[review](lectures/02-la_liste_de_mes_envies/la_liste_de_mes_envies-review.pdf)
 
