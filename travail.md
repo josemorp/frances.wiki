@@ -10,3 +10,7 @@
 
 [Borrador redaccion -Les vacances](travail/borrador_redaccion.odt)
 
+[Entre nous 3 - Exercises pag 171](travail/entre_nou_3-exercises-pag171.odt)
+
+[Entre nous 3 - Exercises pag 28 - lexique](travail/Exerc_p28-lexique.odt)
+
