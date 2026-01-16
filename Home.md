@@ -6,7 +6,7 @@ Professeure: Silvina Cassarino
 
 ## Contenu
 
-* Lectures
+* [Lectures](/lectures.md)
 * Travail
 * Projet
 
