@@ -4,7 +4,7 @@
 
 [Retour de l'I.A.](travail/retour_ia.pdf)
 
-[Prompt autocorrecció IA - Expression écrite](travail/Prompt_autoorrection_de_la_ia-Expression%20écrite-récit.odt)
+[Prompt autocorrecció IA - Expression écrite](travail/Prompt_autoorrection_de_la_ia-Expression_ecrite-recit.odt)
 
 [Forum - Les reseaux sociaux](travail/forum-redes_sociales.odt)
 
