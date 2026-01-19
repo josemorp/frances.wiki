@@ -17,7 +17,7 @@
 
 ## Travaux pratiques
 
-* [TP1](travail/2025-09-25_TP1/index.md)
-* [TP2](travail/2025-10-09_TP2/index.md)
-* [TP3](travail/2025-10-23_TP3/index.md)
-* [TP8](travail/2026-01-15_TP8/index.md)
+* [TP1](travail/2025-09-25_TP1/index)
+* [TP2](travail/2025-10-09_TP2/index)
+* [TP3](travail/2025-10-23_TP3/index)
+* [TP8](travail/2026-01-15_TP8/index)
