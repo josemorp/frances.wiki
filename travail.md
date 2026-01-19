@@ -14,3 +14,10 @@
 
 [Entre nous 3 - Exercises pag 28 - lexique](travail/Exerc_p28-lexique.odt)
 
+
+## Travaux pratiques
+
+* [TP1](travail/2025-09-25_TP1/index.md)
+* [TP2](travail/2025-10-09_TP2/index.md)
+* [TP3](travail/2025-10-23_TP3/index.md)
+* [TP8](travail/2026-01-15_TP8/index.md)
