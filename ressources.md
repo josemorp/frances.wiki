@@ -26,6 +26,8 @@ Adverbios, preposiciones, conjunciones [odt](ressources/adverbios_preposiciones_
 
 ## Expression écrite
 
+[Outil web d'expression écrite](https://www.scribens.fr/)
+
 [Outils pour améliorer la compréhension et l'expression écrites](ressources/Outils_pour_ameliorer_la_comprehension_et_l_expression_ecrites.pdf)
 
 ### Typologies textuelles
