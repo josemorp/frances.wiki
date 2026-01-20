@@ -34,7 +34,9 @@ Adverbios, preposiciones, conjunciones [odt](ressources/adverbios_preposiciones_
 
 « Je suis étudiant(e) en FLE de niveau B1. Je souhaite que tu corriges mon texte, identifies les
 erreurs et me donnes des conseils pour améliorer ma production écrite.
+
 Instructions :
+
 1. Correction : Corrige les fautes d’orthographe, de grammaire, de conjugaison et de syntaxe,
 et explique brièvement chaque correction pour que je puisse comprendre mes erreurs.
 2. Analyse : Identifie les points à améliorer (vocabulaire, structure, clarté, etc.).
@@ -43,12 +45,16 @@ revoir une règle de grammaire, améliorer la structure du texte (introduction,
 développement, conclusion), ou enrichir mon vocabulaire avec des mots/expressions utiles.
 4. Réécriture : Fournis une version corrigée du texte, en montrant comment il pourrait être
 amélioré.
+
 Format de la réponse :
+
 • Correction du texte : [Texte corrigé avec explications succinctes des erreurs]
 • Analyse et retour : [Aspects à améliorer]
 • Conseils pour progresser : [Suggestions adaptées à mon niveau et aux erreurs identifiées]
 • Exemple réécrit : [Texte amélioré avec explications des choix stylistiques ou linguistiques]
+
 Important : Avant de commencer la correction, attends que je soumette mon texte à corriger.
+
 Adapte tes explications à mon niveau B1 pour que je puisse les comprendre facilement. »
 
 
