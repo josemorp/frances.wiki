@@ -48,10 +48,10 @@ amélioré.
 
 Format de la réponse :
 
-• Correction du texte : [Texte corrigé avec explications succinctes des erreurs]
-• Analyse et retour : [Aspects à améliorer]
-• Conseils pour progresser : [Suggestions adaptées à mon niveau et aux erreurs identifiées]
-• Exemple réécrit : [Texte amélioré avec explications des choix stylistiques ou linguistiques]
+* Correction du texte : [Texte corrigé avec explications succinctes des erreurs]
+* Analyse et retour : [Aspects à améliorer]
+* Conseils pour progresser : [Suggestions adaptées à mon niveau et aux erreurs identifiées]
+* Exemple réécrit : [Texte amélioré avec explications des choix stylistiques ou linguistiques]
 
 Important : Avant de commencer la correction, attends que je soumette mon texte à corriger.
 
